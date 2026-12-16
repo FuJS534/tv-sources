@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 11:27:11 UTC",
+  "generated_at": "2026-12-16 11:27:33 UTC",
   "note": "本文件由 GitHub Actions 每日自动生成，请勿手工编辑。",
   "usage": {
     "怎么用": "小米电视装 TVBox / 影视仓 等空壳播放器，把 sources.json 里的 raw_base 拼上具体接口路径，填进播放器的『配置地址』即可。",
