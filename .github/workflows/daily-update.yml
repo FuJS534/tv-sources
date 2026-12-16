@@ -7,9 +7,18 @@ on:
   workflow_dispatch:   # 也可以在 Actions 页面手动点一下立即运行
   push:
     branches: [ main ]
+    paths:
+      # 只看源码/配置变更，避免「自己提交的 sources.json」再次触发自己
+      - 'scripts/**'
+      - '.github/workflows/**'
 
 permissions:
   contents: write
+
+# 同一时间只跑一个，防止两次运行互相 push 冲突
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -17,6 +26,8 @@ jobs:
     steps:
       - name: 检出本仓库
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: 设置 Python
         uses: actions/setup-python@v5
@@ -33,7 +44,17 @@ jobs:
           git add sources.json README.md
           if git diff --cached --quiet; then
             echo "没有变化，跳过提交"
-          else
-            git commit -m "chore: 自动更新节目源 $(date -u '+%Y-%m-%d %H:%M UTC')"
-            git push
+            exit 0
           fi
+          git commit -m "chore: 自动更新节目源 $(date -u '+%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main || { git rebase --abort; echo "rebase 失败，放弃本次"; exit 0; }
+            if git push origin HEAD:main; then
+              echo "推送成功"; exit 0
+            fi
+            echo "第 $i 次推送失败，重试..."
+            sleep $((i * 5))
+          done
+          echo "推送最终失败"
+          exit 1
