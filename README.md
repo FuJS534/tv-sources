@@ -2,7 +2,7 @@
 
 > 本仓库由 GitHub Actions **每天自动更新**，无需手动维护。
 
-最后更新：**2026-12-16 11:29:30 UTC**
+最后更新：**2026-12-16 11:31:13 UTC**
 
 ## 这是什么
 
@@ -23,11 +23,20 @@
 | [TVBoxOSC（开源空壳播放器）](https://github.com/j4Uq/TVBoxOSC) | 2026-11-12 | 18764 | 播放器 | 播放器本体，源靠上面的接口；播放器本身非常稳定 |
 
 ## 怎么在小米电视上用
-
 **第一步：装播放器**
 
-- 推荐 `TVBoxOSC`（开源空壳，长期稳定）或影视仓 / OK影视
-- 下载后传进电视安装（或用「野草助手」「应用管家」这类工具直接推到电视）
+本仓库自带两个 TVBox 安装包（都已适配 32 位电视，小米电视 8GB 版可直接装）：
+
+- 黑壳（推荐，兼容性最好）：`apk/TVBox-heike-armeabi-java.apk`
+- 白壳（兼容安卓 4.x）：`apk/TVBox-baike-java.apk`
+
+下载地址（把下面的地址复制到电视浏览器，或手机下载后用 U 盘/投送）：
+
+- `https://raw.githubusercontent.com/FuJS534/tv-sources/main/apk/TVBox-heike-armeabi-java.apk`
+- `https://raw.githubusercontent.com/FuJS534/tv-sources/main/apk/TVBox-baike-java.apk`
+
+> 小米电视装 APK：设置 → 账号与安全 → 允许安装未知来源应用，然后用「野草助手」「小米投屏」或 U 盘安装。
+
 
 **第二步：填接口地址**
 
@@ -40,10 +49,17 @@
 
 > 具体文件名（如 `接口源/xxx.json`）请到对应仓库里点进去复制完整链接。
 
-**第三步：让它自动更新**
+**第三步：自动更新（已经配好了）**
 
-把本仓库 Fork 一份，然后在你自己仓库的 **Actions** 页面开启 workflow，
-它就会每天自动帮你查一遍上游有没有更新，并刷新这个列表。
+本仓库的 GitHub Actions 每天 **北京时间 04:00** 自动跑一次：
+
+- 抓一遍上面几个上游仓库的最新状态
+- 刷新 `sources.json` 和这份 README
+- 有变化就自动提交（看提交记录里的 `chore: 自动更新节目源`）
+
+所以你在电视上填的接口地址**不用改**，源换了你这边自动跟着换。
+
+想立刻更新一次：打开仓库的 **Actions** → 「每日自动更新节目源」→ Run workflow。
 
 ## 分类速查
 
