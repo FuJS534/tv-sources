@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-12-16 (初始版本，后续由 Actions 自动刷新)",
+  "note": "本文件由 GitHub Actions 每日自动生成，请勿手工编辑。",
+  "usage": {
+    "怎么用": "小米电视装 TVBox / 影视仓 等空壳播放器，把 sources.json 里的 raw_base 拼上具体接口路径，填进播放器的『配置地址』即可。",
+    "更新": "sources.json 里的 pushed_at 就是上游最后更新时间，越新的越活跃。"
+  },
+  "sources": [
+    {
+      "name": "TVAPP（影视/直播/K歌 全覆盖，每天更新）",
+      "repo": "youhunwl/TVAPP",
+      "branch": "main",
+      "category": ["影视", "综艺", "动漫", "少儿", "电视直播", "K歌"],
+      "note": "APK 资源汇总 + TVBox/影视仓接口配置源，最后提交几乎每天都有",
+      "stars": 31214,
+      "pushed_at": "2026-12-15",
+      "upstream": "https://github.com/youhunwl/TVAPP",
+      "raw_base": "https://raw.githubusercontent.com/youhunwl/TVAPP/main",
+      "description": "收集全网 Android TV电视盒子应用，涵盖影视、直播、K歌、工具、游戏等类型，整理优质APK资源，支持便捷下载与自动更新。TVBox/影视仓等影音壳接口配置源。"
+    },
+    {
+      "name": "Tvbox-QingNing（影视仓接口与直播源，多仓）",
+      "repo": "Zhou-Li-Bin/Tvbox-QingNing",
+      "branch": "main",
+      "category": ["影视", "综艺", "动漫", "直播源"],
+      "note": "单仓/多仓接口，含直播接口与配置线路",
+      "stars": 2372,
+      "pushed_at": "2026-12-13",
+      "upstream": "https://github.com/Zhou-Li-Bin/Tvbox-QingNing",
+      "raw_base": "https://raw.githubusercontent.com/Zhou-Li-Bin/Tvbox-QingNing/main",
+      "description": "永久免费更新/搜集分享/TVBox接口和直播源/影视仓接口和直播源/直播接口/电视接口含配置接口线路/单仓和多仓/优质的数据源"
+    },
+    {
+      "name": "iptv-api（直播源自动采集/校验/测速）",
+      "repo": "Guovin/iptv-api",
+      "branch": "main",
+      "category": ["电视直播"],
+      "note": "GitHub Actions 定时产出 M3U/TXT/API，自带测速校验",
+      "stars": 26650,
+      "pushed_at": "2026-10-14",
+      "upstream": "https://github.com/Guovin/iptv-api",
+      "raw_base": "https://raw.githubusercontent.com/Guovin/iptv-api/main",
+      "description": "IPTV直播源自动更新工具：自动采集、校验、测速并生成可播放结果，支持 M3U/TXT/API 输出、自定义频道、IPv4/IPv6、Docker、GitHub Actions、CLI 与 GUI 多端部署"
+    },
+    {
+      "name": "IPTV（直播源合集，月度更新）",
+      "repo": "dongyubin/IPTV",
+      "branch": "main",
+      "category": ["电视直播", "体育"],
+      "note": "央视/卫视/地方台 M3U，含体育与 F1 直播源",
+      "stars": 4788,
+      "pushed_at": "2026-12-11",
+      "upstream": "https://github.com/dongyubin/IPTV",
+      "raw_base": "https://raw.githubusercontent.com/dongyubin/IPTV/main",
+      "description": "2026年12月更新直播源，体育直播源、F1直播源，IPTV电视直播源、APTV电视直播源、中国IPTV直播源M3U、TVBox接口、电视家替代APP"
+    },
+    {
+      "name": "TVBoxOSC（开源空壳播放器）",
+      "repo": "j4Uq/TVBoxOSC",
+      "branch": "main",
+      "category": ["播放器"],
+      "note": "播放器本体，源靠上面的接口；播放器本身非常稳定",
+      "stars": 18764,
+      "pushed_at": "2026-11-12",
+      "upstream": "https://github.com/j4Uq/TVBoxOSC",
+      "raw_base": "https://raw.githubusercontent.com/j4Uq/TVBoxOSC/main",
+      "description": "TVBox 开源空壳播放器"
+    }
+  ]
+}
