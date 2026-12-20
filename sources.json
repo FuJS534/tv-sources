@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 22:38:38 UTC",
+  "generated_at": "2026-12-20 22:56:34 UTC",
   "note": "本文件由 GitHub Actions 每日自动生成，请勿手工编辑。",
   "usage": {
     "怎么用": "小米电视装 TVBox / 影视仓 等空壳播放器，把 sources.json 里的 raw_base 拼上具体接口路径，填进播放器的『配置地址』即可。",
@@ -19,7 +19,7 @@
         "K歌"
       ],
       "note": "APK 资源汇总 + TVBox/影视仓接口配置源，最后提交几乎每天都有",
-      "stars": 31543,
+      "stars": 31664,
       "pushed_at": "2026-12-18",
       "last_commit": {
         "sha": "92b6b51",
@@ -42,7 +42,7 @@
         "直播源"
       ],
       "note": "单仓/多仓接口，含直播接口与配置线路",
-      "stars": 2393,
+      "stars": 2402,
       "pushed_at": "2026-12-19",
       "last_commit": {
         "sha": "4608b47",
@@ -62,7 +62,7 @@
         "电视直播"
       ],
       "note": "GitHub Actions 定时产出 M3U/TXT/API，自带测速校验",
-      "stars": 26677,
+      "stars": 26692,
       "pushed_at": "2026-10-14",
       "last_commit": null,
       "homepage": "https://guovin.github.io/iptv-api/",
@@ -79,7 +79,7 @@
         "体育"
       ],
       "note": "央视/卫视/地方台 M3U，含体育与 F1 直播源",
-      "stars": 4799,
+      "stars": 4803,
       "pushed_at": "2026-12-11",
       "last_commit": {
         "sha": "6bb175c",
@@ -99,7 +99,7 @@
         "播放器"
       ],
       "note": "播放器本体，源靠上面的接口；播放器本身非常稳定",
-      "stars": 18814,
+      "stars": 18827,
       "pushed_at": "2026-11-12",
       "last_commit": null,
       "homepage": "",
