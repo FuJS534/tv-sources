@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 01:56:48 UTC",
+  "generated_at": "2026-12-23 00:02:07 UTC",
   "note": "本文件由 GitHub Actions 每日自动生成，请勿手工编辑。",
   "usage": {
     "怎么用": "小米电视装 TVBox / 影视仓 等空壳播放器，把 sources.json 里的 raw_base 拼上具体接口路径，填进播放器的『配置地址』即可。",
@@ -19,18 +19,17 @@
         "K歌"
       ],
       "note": "APK 资源汇总 + TVBox/影视仓接口配置源，最后提交几乎每天都有",
-      "stars": 31664,
-      "pushed_at": "2026-12-18",
+      "stars": 31816,
+      "pushed_at": "2026-12-22",
       "last_commit": {
-        "sha": "92b6b51",
-        "date": "2026-12-18",
-        "message": "更新Cinetry v0.8.6"
+        "sha": "87804f0",
+        "date": "2026-12-22",
+        "message": "更新FongMi影视v5.9.8"
       },
-      "homepage": null,
+      "homepage": "https://app.iyouhun.com",
       "upstream": "https://github.com/youhunwl/TVAPP",
       "raw_base": "https://raw.githubusercontent.com/youhunwl/TVAPP/main",
-      "description": "收集全网 Android TV电视盒子应用，涵盖影视、直播、K歌、工具、游戏等类型，整理优质APK资源，支持便捷下载与自动更新。提供安全验证、分类索引与兼容性标注，助力用户打造家庭影音娱乐中心！              ✅ TVBox/影视仓等影音壳接口配置源。",
-      "_stale": true
+      "description": "收集全网 Android TV电视盒子应用，涵盖影视、直播、K歌、工具、游戏等类型，整理优质APK资源，支持便捷下载与自动更新。提供安全验证、分类索引与兼容性标注，助力用户打造家庭影音娱乐中心！              ✅ TVBox/影视仓等影音壳接口配置源。"
     },
     {
       "name": "Tvbox-QingNing（影视仓接口与直播源，多仓）",
@@ -43,18 +42,17 @@
         "直播源"
       ],
       "note": "单仓/多仓接口，含直播接口与配置线路",
-      "stars": 2402,
+      "stars": 2409,
       "pushed_at": "2026-12-19",
       "last_commit": {
         "sha": "4608b47",
         "date": "2026-12-19",
         "message": "2026/12/20 更新8款软件"
       },
-      "homepage": null,
+      "homepage": "https://132130.top",
       "upstream": "https://github.com/Zhou-Li-Bin/Tvbox-QingNing",
       "raw_base": "https://raw.githubusercontent.com/Zhou-Li-Bin/Tvbox-QingNing/main",
-      "description": "永久免费更新/搜集分享/TVBox接口和直播源/影视仓接口和直播源/直播接口/电视接口含配置接口线路/单仓和多仓/优质的数据源/配置线路/影视源/TV源/tv线路/电视直播软件分享/电视盒子软件分享/国外线路/影视软件/IPTV",
-      "_stale": true
+      "description": "永久免费更新/搜集分享/TVBox接口和直播源/影视仓接口和直播源/直播接口/电视接口含配置接口线路/单仓和多仓/优质的数据源/配置线路/影视源/TV源/tv线路/电视直播软件分享/电视盒子软件分享/国外线路/影视软件/IPTV"
     },
     {
       "name": "iptv-api（直播源自动采集/校验/测速）",
@@ -64,14 +62,13 @@
         "电视直播"
       ],
       "note": "GitHub Actions 定时产出 M3U/TXT/API，自带测速校验",
-      "stars": 26692,
+      "stars": 26723,
       "pushed_at": "2026-10-14",
       "last_commit": null,
-      "homepage": null,
+      "homepage": "https://guovin.github.io/iptv-api/",
       "upstream": "https://github.com/Guovin/iptv-api",
       "raw_base": "https://raw.githubusercontent.com/Guovin/iptv-api/main",
-      "description": "⚡️ IPTV直播源自动更新工具：自动采集、校验、测速并生成可播放结果，支持 M3U/TXT/API 输出、自定义频道、IPv4/IPv6、Docker、GitHub Actions、CLI 与 GUI 多端部署",
-      "_stale": true
+      "description": "⚡️ IPTV直播源自动更新工具：自动采集、校验、测速并生成可播放结果，支持 M3U/TXT/API 输出、自定义频道、IPv4/IPv6、Docker、GitHub Actions、CLI 与 GUI 多端部署"
     },
     {
       "name": "IPTV（直播源合集，月度更新）",
@@ -82,7 +79,7 @@
         "体育"
       ],
       "note": "央视/卫视/地方台 M3U，含体育与 F1 直播源",
-      "stars": 4805,
+      "stars": 4809,
       "pushed_at": "2026-12-11",
       "last_commit": {
         "sha": "6bb175c",
@@ -102,7 +99,7 @@
         "播放器"
       ],
       "note": "播放器本体，源靠上面的接口；播放器本身非常稳定",
-      "stars": 18840,
+      "stars": 18851,
       "pushed_at": "2026-11-12",
       "last_commit": null,
       "homepage": "",
