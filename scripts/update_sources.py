@@ -18,9 +18,18 @@ import time
 import urllib.request
 import urllib.error
 
+# 可选：在 Actions 里注入 GITHUB_TOKEN，把 API 限额从 60 次/小时提到 1000 次/小时
+GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+
 # ============================================================
 # 上游项目列表：按「更新勤快程度」排序（越靠前越勤）
 # 想加新的源，就在这里加一条即可。
+#
+# 可选字段（README 的「第二步」会直接列出，用户不用再猜文件名）：
+#   config_url      TVBox / 影视仓可以直接粘贴的接口配置 JSON
+#   playlist_url    直播软件可以直接粘贴的 M3U 直播源
+#   playlist_txt_url 直播软件可以直接粘贴的 TXT 直播源
+#   guide_url       没有现成直链时，上游 README 里对应的获取入口
 # ============================================================
 UPSTREAMS = [
     {
@@ -29,6 +38,7 @@ UPSTREAMS = [
         "branch": "main",
         "category": ["影视", "综艺", "动漫", "少儿", "电视直播", "K歌"],
         "note": "APK 资源汇总 + TVBox/影视仓接口配置源，最后提交几乎每天都有",
+        "guide_url": "https://github.com/youhunwl/TVAPP#接口源-",
     },
     {
         "name": "Tvbox-QingNing（影视仓接口与直播源，多仓）",
@@ -36,13 +46,17 @@ UPSTREAMS = [
         "branch": "main",
         "category": ["影视", "综艺", "动漫", "直播源"],
         "note": "单仓/多仓接口，含直播接口与配置线路",
+        "guide_url": "https://github.com/Zhou-Li-Bin/Tvbox-QingNing#𝟬𝟱-单个接口分享链接",
     },
     {
         "name": "iptv-api（直播源自动采集/校验/测速）",
         "repo": "Guovin/iptv-api",
-        "branch": "main",
+        "branch": "master",
         "category": ["电视直播"],
         "note": "GitHub Actions 定时产出 M3U/TXT/API，自带测速校验",
+        "playlist_url": "https://guovin.github.io/iptv-api/result.m3u",
+        "playlist_txt_url": "https://guovin.github.io/iptv-api/result.txt",
+        "guide_url": "https://guovin.github.io/iptv-api/",
     },
     {
         "name": "IPTV（直播源合集，月度更新）",
@@ -50,13 +64,26 @@ UPSTREAMS = [
         "branch": "main",
         "category": ["电视直播", "体育"],
         "note": "央视/卫视/地方台 M3U，含体育与 F1 直播源",
+        "guide_url": "https://github.com/dongyubin/IPTV#2026最全最新iptv电视直播源及工具",
+    },
+    {
+        "name": "fanmingming/live（每日更新 M3U 直播源）",
+        "repo": "fanmingming/live",
+        "branch": "main",
+        "category": ["电视直播"],
+        "note": "央视/卫视/地方/港澳台/国际，带 EPG，仓库每天都有提交",
+        "playlist_url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
+        "playlist_extra_url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+        "playlist_extra_note": "IPv6 专用 M3U",
+        "guide_url": "https://github.com/fanmingming/live",
     },
     {
         "name": "TVBoxOSC（开源空壳播放器）",
         "repo": "j4Uq/TVBoxOSC",
-        "branch": "main",
+        "branch": "master",
         "category": ["播放器"],
         "note": "播放器本体，源靠上面的接口；播放器本身非常稳定",
+        "guide_url": "https://github.com/j4Uq/TVBoxOSC",
     },
 ]
 
@@ -67,6 +94,8 @@ def fetch_json(url, timeout=20):
         "User-Agent": "tv-sources-bot/1.0",
         "Accept": "application/vnd.github+json",
     }
+    if GITHUB_TOKEN:
+        headers["Authorization"] = f"Bearer {GITHUB_TOKEN}"
     for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers=headers)
@@ -129,10 +158,19 @@ def build():
             "homepage": info.get("homepage") if info else None,
             "upstream": f"https://github.com/{up['repo']}",
             "raw_base": raw_url(up["repo"], up["branch"]),
+            "config_url": up.get("config_url"),
+            "playlist_url": up.get("playlist_url"),
+            "playlist_txt_url": up.get("playlist_txt_url"),
+            "playlist_extra_url": up.get("playlist_extra_url"),
+            "playlist_extra_note": up.get("playlist_extra_note"),
+            "guide_url": up.get("guide_url"),
             "description": desc[:200],
         }
         sources.append(entry)
         print(f"  → {pushed or '未知'} | ★{stars or 0}")
+
+    # 顺序保持 UPSTREAMS 的手工排序（按更新勤快程度）；iptv-api 这类仓库
+    # 代码不动但 Actions 每天出结果，pushed_at 会很旧，所以不按日期自动排。
 
     out = {
         "generated_at": time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()),
@@ -169,7 +207,8 @@ def render_readme(data):
     for s in data["sources"]:
         cat = "、".join(s["category"])
         lines.append(
-            f"| [{s['name']}]({s['upstream']}) | {s['pushed_at'] or '—'} | "
+            f"| [{s['name']}]({s['upstream']}) | {s['pushed_at'] or '—'}"
+            f"{'（旧）' if s.get('_stale') else ''} | "
             f"{s['stars'] or '—'} | {cat} | {s['note']} |"
         )
     lines.append("")
@@ -191,15 +230,30 @@ def render_readme(data):
     lines.append("")
     lines.append("**第二步：填接口地址**")
     lines.append("")
-    lines.append("打开播放器 → 设置 → 配置地址，把下面任意一个地址粘进去：")
+    lines.append("TVBox / 影视仓：打开播放器 → 设置 → 配置地址，粘贴「接口配置」；")
+    lines.append("直播软件（酷9、TiviMate、APTV 等）：粘贴「直播源」。")
     lines.append("")
     for s in data["sources"]:
         if "播放器" in s["category"]:
             continue
-        lines.append(f"- {s['name']}：`{s['raw_base']}/`")
-    lines.append("")
-    lines.append("> 具体文件名（如 `接口源/xxx.json`）请到对应仓库里点进去复制完整链接。")
-    lines.append("")
+        lines.append(f"**{s['name']}**")
+        lines.append("")
+        if s.get("config_url"):
+            lines.append(f"- 接口配置（TVBox/影视仓）：`{s['config_url']}`")
+        if s.get("playlist_url"):
+            lines.append(f"- 直播源 M3U：`{s['playlist_url']}`")
+        if s.get("playlist_txt_url"):
+            lines.append(f"- 直播源 TXT：`{s['playlist_txt_url']}`")
+        if s.get("playlist_extra_url"):
+            lines.append(f"- {s.get('playlist_extra_note') or '备用地址'}：`{s['playlist_extra_url']}`")
+        if not (s.get("config_url") or s.get("playlist_url") or s.get("playlist_txt_url") or s.get("playlist_extra_url")):
+            lines.append("- 该仓库是接口收集页，没有固定直链；进入上游 README 获取最新接口：")
+        if s.get("guide_url"):
+            lines.append(f"- 获取/使用说明：{s['guide_url']}")
+        lines.append("")
+    if any(s.get("_stale") for s in data["sources"]):
+        lines.append("> ⚠️ 标了「旧」的源：本次抓取上游失败，沿用了上一次的数据，次日会自动重试。")
+        lines.append("")
     lines.append("**第三步：自动更新（已经配好了）**")
     lines.append("")
     lines.append("本仓库的 GitHub Actions 每天 **北京时间 04:00** 自动跑一次：")
@@ -207,6 +261,7 @@ def render_readme(data):
     lines.append("- 抓一遍上面几个上游仓库的最新状态")
     lines.append("- 刷新 `sources.json` 和这份 README")
     lines.append("- 有变化就自动提交（看提交记录里的 `chore: 自动更新节目源`）")
+    lines.append("- 「节目源一览」的顺序是按更新勤快程度人工排的，不按日期自动排")
     lines.append("")
     lines.append("所以你在电视上填的接口地址**不用改**，源换了你这边自动跟着换。")
     lines.append("")
@@ -220,7 +275,7 @@ def render_readme(data):
     lines.append("| 综艺节目 | 影视类接口源（一般内置综艺分类）|")
     lines.append("| 少儿动画 | 影视类接口源 + 教育学习类 APK（儿歌多多 PV、宝宝趣学 等）|")
     lines.append("| 动漫（日漫/国漫）| 影视类接口源 + 囧次元 TV 版 |")
-    lines.append("| 电视直播（央视/卫视）| 电视直播类直播源（iptv-api / dongyubin/IPTV）|")
+    lines.append("| 电视直播（央视/卫视）| 电视直播类直播源（fanmingming/live / iptv-api / dongyubin/IPTV）|")
     lines.append("")
     lines.append("## 提醒")
     lines.append("")
@@ -254,16 +309,24 @@ def main():
     # GitHub API 限流/失败时，用上次的数据补上，避免把好的数据冲掉
     missing = 0
     for s in data["sources"]:
-        if not s.get("pushed_at") and s["repo"] in prev:
-            old = prev[s["repo"]]
-            s["pushed_at"] = old.get("pushed_at", "")
-            s["stars"] = old.get("stars")
-            s["last_commit"] = old.get("last_commit")
-            s["description"] = old.get("description", "")
+        old = prev.get(s["repo"], {})
+        stale = False
+        if not s.get("pushed_at"):
+            if old:
+                s["pushed_at"] = old.get("pushed_at", "")
+                s["stars"] = old.get("stars")
+                s["description"] = old.get("description", "")
+            stale = True
+        # 仓库信息拿到了，但「最新提交」接口失败（或被限流）时也沿用上次的
+        if not s.get("last_commit") and old.get("last_commit"):
+            s["last_commit"] = old["last_commit"]
+            stale = True
+        if stale:
             s["_stale"] = True
             missing += 1
 
-    fetched = len(data["sources"]) - missing
+    # 只有「整个仓库信息都没抓到」才算失败；单纯缺最新提交不算
+    fetched = sum(1 for s in data["sources"] if s.get("pushed_at"))
     print(f"  → 成功抓取 {fetched} 个，沿用旧数据 {missing} 个")
 
     if fetched == 0:

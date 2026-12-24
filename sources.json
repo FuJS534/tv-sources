@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 23:54:39 UTC",
+  "generated_at": "2026-12-24 16:35:36 UTC",
   "note": "本文件由 GitHub Actions 每日自动生成，请勿手工编辑。",
   "usage": {
     "怎么用": "小米电视装 TVBox / 影视仓 等空壳播放器，把 sources.json 里的 raw_base 拼上具体接口路径，填进播放器的『配置地址』即可。",
@@ -19,16 +19,22 @@
         "K歌"
       ],
       "note": "APK 资源汇总 + TVBox/影视仓接口配置源，最后提交几乎每天都有",
-      "stars": 31896,
-      "pushed_at": "2026-12-23",
+      "stars": 31958,
+      "pushed_at": "2026-12-24",
       "last_commit": {
-        "sha": "761c78d",
-        "date": "2026-12-23",
-        "message": "更新麦动KTV 3.0.4"
+        "sha": "513fee1",
+        "date": "2026-12-24",
+        "message": "统一文案"
       },
       "homepage": "https://app.iyouhun.com",
       "upstream": "https://github.com/youhunwl/TVAPP",
       "raw_base": "https://raw.githubusercontent.com/youhunwl/TVAPP/main",
+      "config_url": null,
+      "playlist_url": null,
+      "playlist_txt_url": null,
+      "playlist_extra_url": null,
+      "playlist_extra_note": null,
+      "guide_url": "https://github.com/youhunwl/TVAPP#接口源-",
       "description": "收集全网 Android TV电视盒子应用，涵盖影视、直播、K歌、工具、游戏等类型，整理优质APK资源，支持便捷下载与自动更新。提供安全验证、分类索引与兼容性标注，助力用户打造家庭影音娱乐中心！              ✅ TVBox/影视仓等影音壳接口配置源。"
     },
     {
@@ -42,32 +48,48 @@
         "直播源"
       ],
       "note": "单仓/多仓接口，含直播接口与配置线路",
-      "stars": 2415,
-      "pushed_at": "2026-12-19",
+      "stars": 2422,
+      "pushed_at": "2026-12-24",
       "last_commit": {
-        "sha": "4608b47",
-        "date": "2026-12-19",
-        "message": "2026/12/20 更新8款软件"
+        "sha": "e89734e",
+        "date": "2026-12-24",
+        "message": "2026/12/25 更新15款软件"
       },
       "homepage": "https://132130.top",
       "upstream": "https://github.com/Zhou-Li-Bin/Tvbox-QingNing",
       "raw_base": "https://raw.githubusercontent.com/Zhou-Li-Bin/Tvbox-QingNing/main",
+      "config_url": null,
+      "playlist_url": null,
+      "playlist_txt_url": null,
+      "playlist_extra_url": null,
+      "playlist_extra_note": null,
+      "guide_url": "https://github.com/Zhou-Li-Bin/Tvbox-QingNing#𝟬𝟱-单个接口分享链接",
       "description": "永久免费更新/搜集分享/TVBox接口和直播源/影视仓接口和直播源/直播接口/电视接口含配置接口线路/单仓和多仓/优质的数据源/配置线路/影视源/TV源/tv线路/电视直播软件分享/电视盒子软件分享/国外线路/影视软件/IPTV"
     },
     {
       "name": "iptv-api（直播源自动采集/校验/测速）",
       "repo": "Guovin/iptv-api",
-      "branch": "main",
+      "branch": "master",
       "category": [
         "电视直播"
       ],
       "note": "GitHub Actions 定时产出 M3U/TXT/API，自带测速校验",
-      "stars": 26738,
+      "stars": 26742,
       "pushed_at": "2026-10-14",
-      "last_commit": null,
+      "last_commit": {
+        "sha": "6ea026f",
+        "date": "2026-10-14",
+        "message": "docs: remove diagram format and maintenance notes from architecture guides"
+      },
       "homepage": "https://guovin.github.io/iptv-api/",
       "upstream": "https://github.com/Guovin/iptv-api",
-      "raw_base": "https://raw.githubusercontent.com/Guovin/iptv-api/main",
+      "raw_base": "https://raw.githubusercontent.com/Guovin/iptv-api/master",
+      "config_url": null,
+      "playlist_url": "https://guovin.github.io/iptv-api/result.m3u",
+      "playlist_txt_url": "https://guovin.github.io/iptv-api/result.txt",
+      "playlist_extra_url": null,
+      "playlist_extra_note": null,
+      "guide_url": "https://guovin.github.io/iptv-api/",
       "description": "⚡️ IPTV直播源自动更新工具：自动采集、校验、测速并生成可播放结果，支持 M3U/TXT/API 输出、自定义频道、IPv4/IPv6、Docker、GitHub Actions、CLI 与 GUI 多端部署"
     },
     {
@@ -79,7 +101,7 @@
         "体育"
       ],
       "note": "央视/卫视/地方台 M3U，含体育与 F1 直播源",
-      "stars": 4813,
+      "stars": 4816,
       "pushed_at": "2026-12-11",
       "last_commit": {
         "sha": "6bb175c",
@@ -89,22 +111,64 @@
       "homepage": "https://www.wangdu.site/software/av-read/339.html",
       "upstream": "https://github.com/dongyubin/IPTV",
       "raw_base": "https://raw.githubusercontent.com/dongyubin/IPTV/main",
+      "config_url": null,
+      "playlist_url": null,
+      "playlist_txt_url": null,
+      "playlist_extra_url": null,
+      "playlist_extra_note": null,
+      "guide_url": "https://github.com/dongyubin/IPTV#2026最全最新iptv电视直播源及工具",
       "description": "2026年12月更新直播源，体育直播源、F1直播源，IPTV电视直播源、APTV电视直播源、IPTV直播软件、中国IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6，TVBox接口，福利节目源，IPTV检查工具、电视家替代APP"
+    },
+    {
+      "name": "fanmingming/live（每日更新 M3U 直播源）",
+      "repo": "fanmingming/live",
+      "branch": "main",
+      "category": [
+        "电视直播"
+      ],
+      "note": "央视/卫视/地方/港澳台/国际，带 EPG，仓库每天都有提交",
+      "stars": 29220,
+      "pushed_at": "2026-12-24",
+      "last_commit": {
+        "sha": "115760c",
+        "date": "2026-12-24",
+        "message": "EPG Update."
+      },
+      "homepage": "https://live.fanmingming.com/",
+      "upstream": "https://github.com/fanmingming/live",
+      "raw_base": "https://raw.githubusercontent.com/fanmingming/live/main",
+      "config_url": null,
+      "playlist_url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
+      "playlist_txt_url": null,
+      "playlist_extra_url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+      "playlist_extra_note": "IPv6 专用 M3U",
+      "guide_url": "https://github.com/fanmingming/live",
+      "description": "✯ 可直连访问的电视/广播图标库与相关工具项目 ✯ 🔕 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问 🔕"
     },
     {
       "name": "TVBoxOSC（开源空壳播放器）",
       "repo": "j4Uq/TVBoxOSC",
-      "branch": "main",
+      "branch": "master",
       "category": [
         "播放器"
       ],
       "note": "播放器本体，源靠上面的接口；播放器本身非常稳定",
-      "stars": 18862,
+      "stars": 18868,
       "pushed_at": "2026-11-12",
-      "last_commit": null,
+      "last_commit": {
+        "sha": "4d3cbb3",
+        "date": "2026-11-12",
+        "message": "89ec1b7504426b3ff5e9d0996c3bbf50c9d2eff0"
+      },
       "homepage": "",
       "upstream": "https://github.com/j4Uq/TVBoxOSC",
-      "raw_base": "https://raw.githubusercontent.com/j4Uq/TVBoxOSC/main",
+      "raw_base": "https://raw.githubusercontent.com/j4Uq/TVBoxOSC/master",
+      "config_url": null,
+      "playlist_url": null,
+      "playlist_txt_url": null,
+      "playlist_extra_url": null,
+      "playlist_extra_note": null,
+      "guide_url": "https://github.com/j4Uq/TVBoxOSC",
       "description": ""
     }
   ]
