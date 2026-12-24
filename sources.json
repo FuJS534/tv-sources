@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 16:36:08 UTC",
+  "generated_at": "2026-12-24 23:50:17 UTC",
   "note": "本文件由 GitHub Actions 每日自动生成，请勿手工编辑。",
   "usage": {
     "怎么用": "小米电视装 TVBox / 影视仓 等空壳播放器，把 sources.json 里的 raw_base 拼上具体接口路径，填进播放器的『配置地址』即可。",
@@ -19,7 +19,7 @@
         "K歌"
       ],
       "note": "APK 资源汇总 + TVBox/影视仓接口配置源，最后提交几乎每天都有",
-      "stars": 31958,
+      "stars": 31965,
       "pushed_at": "2026-12-24",
       "last_commit": {
         "sha": "513fee1",
@@ -48,7 +48,7 @@
         "直播源"
       ],
       "note": "单仓/多仓接口，含直播接口与配置线路",
-      "stars": 2422,
+      "stars": 2423,
       "pushed_at": "2026-12-24",
       "last_commit": {
         "sha": "e89734e",
@@ -74,7 +74,7 @@
         "电视直播"
       ],
       "note": "GitHub Actions 定时产出 M3U/TXT/API，自带测速校验",
-      "stars": 26742,
+      "stars": 26744,
       "pushed_at": "2026-10-14",
       "last_commit": {
         "sha": "6ea026f",
@@ -130,7 +130,7 @@
       "stars": 29220,
       "pushed_at": "2026-12-24",
       "last_commit": {
-        "sha": "115760c",
+        "sha": "a71aaec",
         "date": "2026-12-24",
         "message": "EPG Update."
       },
@@ -153,7 +153,7 @@
         "播放器"
       ],
       "note": "播放器本体，源靠上面的接口；播放器本身非常稳定",
-      "stars": 18868,
+      "stars": 18872,
       "pushed_at": "2026-11-12",
       "last_commit": {
         "sha": "4d3cbb3",
