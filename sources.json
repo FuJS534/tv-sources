@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 23:50:17 UTC",
+  "generated_at": "2026-12-25 23:37:24 UTC",
   "note": "本文件由 GitHub Actions 每日自动生成，请勿手工编辑。",
   "usage": {
     "怎么用": "小米电视装 TVBox / 影视仓 等空壳播放器，把 sources.json 里的 raw_base 拼上具体接口路径，填进播放器的『配置地址』即可。",
@@ -19,7 +19,7 @@
         "K歌"
       ],
       "note": "APK 资源汇总 + TVBox/影视仓接口配置源，最后提交几乎每天都有",
-      "stars": 31965,
+      "stars": 32041,
       "pushed_at": "2026-12-24",
       "last_commit": {
         "sha": "513fee1",
@@ -48,7 +48,7 @@
         "直播源"
       ],
       "note": "单仓/多仓接口，含直播接口与配置线路",
-      "stars": 2423,
+      "stars": 2432,
       "pushed_at": "2026-12-24",
       "last_commit": {
         "sha": "e89734e",
@@ -74,7 +74,7 @@
         "电视直播"
       ],
       "note": "GitHub Actions 定时产出 M3U/TXT/API，自带测速校验",
-      "stars": 26744,
+      "stars": 26761,
       "pushed_at": "2026-10-14",
       "last_commit": {
         "sha": "6ea026f",
@@ -101,7 +101,7 @@
         "体育"
       ],
       "note": "央视/卫视/地方台 M3U，含体育与 F1 直播源",
-      "stars": 4816,
+      "stars": 4819,
       "pushed_at": "2026-12-11",
       "last_commit": {
         "sha": "6bb175c",
@@ -127,11 +127,11 @@
         "电视直播"
       ],
       "note": "央视/卫视/地方/港澳台/国际，带 EPG，仓库每天都有提交",
-      "stars": 29220,
-      "pushed_at": "2026-12-24",
+      "stars": 29231,
+      "pushed_at": "2026-12-25",
       "last_commit": {
-        "sha": "a71aaec",
-        "date": "2026-12-24",
+        "sha": "ee3222a",
+        "date": "2026-12-25",
         "message": "EPG Update."
       },
       "homepage": "https://live.fanmingming.com/",
@@ -153,7 +153,7 @@
         "播放器"
       ],
       "note": "播放器本体，源靠上面的接口；播放器本身非常稳定",
-      "stars": 18872,
+      "stars": 18882,
       "pushed_at": "2026-11-12",
       "last_commit": {
         "sha": "4d3cbb3",
