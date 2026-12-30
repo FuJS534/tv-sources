@@ -2,7 +2,7 @@
 
 > 本仓库由 GitHub Actions **每天自动更新**，无需手动维护。
 
-最后更新：**2026-12-29 02:41:42 UTC**
+最后更新：**2026-12-30 00:59:41 UTC**
 
 ## 这是什么
 
@@ -16,12 +16,12 @@
 
 | 名称 | 最后更新 | ⭐ | 分类 | 说明 |
 |---|---|---|---|---|
-| [TVAPP（影视/直播/K歌 全覆盖，每天更新）](https://github.com/youhunwl/TVAPP) | 2026-12-28 | 32292 | 影视、综艺、动漫、少儿、电视直播、K歌 | APK 资源汇总 + TVBox/影视仓接口配置源，最后提交几乎每天都有 |
-| [Tvbox-QingNing（影视仓接口与直播源，多仓）](https://github.com/Zhou-Li-Bin/Tvbox-QingNing) | 2026-12-28 | 2453 | 影视、综艺、动漫、直播源 | 单仓/多仓接口，含直播接口与配置线路 |
-| [iptv-api（直播源自动采集/校验/测速）](https://github.com/Guovin/iptv-api) | 2026-10-14 | 26789 | 电视直播 | GitHub Actions 定时产出 M3U/TXT/API，自带测速校验 |
+| [TVAPP（影视/直播/K歌 全覆盖，每天更新）](https://github.com/youhunwl/TVAPP) | 2026-12-28 | 32359 | 影视、综艺、动漫、少儿、电视直播、K歌 | APK 资源汇总 + TVBox/影视仓接口配置源，最后提交几乎每天都有 |
+| [Tvbox-QingNing（影视仓接口与直播源，多仓）](https://github.com/Zhou-Li-Bin/Tvbox-QingNing) | 2026-12-29 | 2460 | 影视、综艺、动漫、直播源 | 单仓/多仓接口，含直播接口与配置线路 |
+| [iptv-api（直播源自动采集/校验/测速）](https://github.com/Guovin/iptv-api) | 2026-10-14 | 26791 | 电视直播 | GitHub Actions 定时产出 M3U/TXT/API，自带测速校验 |
 | [IPTV（直播源合集，月度更新）](https://github.com/dongyubin/IPTV) | 2026-12-11 | 4826 | 电视直播、体育 | 央视/卫视/地方台 M3U，含体育与 F1 直播源 |
-| [fanmingming/live（每日更新 M3U 直播源）](https://github.com/fanmingming/live) | 2026-12-29 | 29257 | 电视直播 | 央视/卫视/地方/港澳台/国际，带 EPG，仓库每天都有提交 |
-| [TVBoxOSC（开源空壳播放器）](https://github.com/j4Uq/TVBoxOSC) | 2026-11-12 | 18922 | 播放器 | 播放器本体，源靠上面的接口；播放器本身非常稳定 |
+| [fanmingming/live（每日更新 M3U 直播源）](https://github.com/fanmingming/live) | 2026-12-29 | 29265 | 电视直播 | 央视/卫视/地方/港澳台/国际，带 EPG，仓库每天都有提交 |
+| [TVBoxOSC（开源空壳播放器）](https://github.com/j4Uq/TVBoxOSC) | 2026-11-12 | 18932 | 播放器 | 播放器本体，源靠上面的接口；播放器本身非常稳定 |
 
 ## 怎么在小米电视上用
 **第一步：装播放器**

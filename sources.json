@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 02:41:42 UTC",
+  "generated_at": "2026-12-30 00:59:41 UTC",
   "note": "本文件由 GitHub Actions 每日自动生成，请勿手工编辑。",
   "usage": {
     "怎么用": "小米电视装 TVBox / 影视仓 等空壳播放器，把 sources.json 里的 raw_base 拼上具体接口路径，填进播放器的『配置地址』即可。",
@@ -19,7 +19,7 @@
         "K歌"
       ],
       "note": "APK 资源汇总 + TVBox/影视仓接口配置源，最后提交几乎每天都有",
-      "stars": 32292,
+      "stars": 32359,
       "pushed_at": "2026-12-28",
       "last_commit": {
         "sha": "a65742c",
@@ -48,12 +48,12 @@
         "直播源"
       ],
       "note": "单仓/多仓接口，含直播接口与配置线路",
-      "stars": 2453,
-      "pushed_at": "2026-12-28",
+      "stars": 2460,
+      "pushed_at": "2026-12-29",
       "last_commit": {
-        "sha": "eeb68dd",
-        "date": "2026-12-28",
-        "message": "2026/12/29 更新软件"
+        "sha": "00c06ae",
+        "date": "2026-12-29",
+        "message": "Update visitor counter in README"
       },
       "homepage": "https://132130.top",
       "upstream": "https://github.com/Zhou-Li-Bin/Tvbox-QingNing",
@@ -64,7 +64,7 @@
       "playlist_extra_url": null,
       "playlist_extra_note": null,
       "guide_url": "https://github.com/Zhou-Li-Bin/Tvbox-QingNing#𝟬𝟱-单个接口分享链接",
-      "description": "永久免费更新/搜集分享/TVBox接口和直播源/影视仓接口和直播源/直播接口/电视接口含配置接口线路/单仓和多仓/优质的数据源/配置线路/影视源/TV源/tv线路/电视直播软件分享/电视盒子软件分享/国外线路/影视软件/IPTV"
+      "description": "永久免费更新/各类壳子软件推荐"
     },
     {
       "name": "iptv-api（直播源自动采集/校验/测速）",
@@ -74,7 +74,7 @@
         "电视直播"
       ],
       "note": "GitHub Actions 定时产出 M3U/TXT/API，自带测速校验",
-      "stars": 26789,
+      "stars": 26791,
       "pushed_at": "2026-10-14",
       "last_commit": {
         "sha": "6ea026f",
@@ -127,10 +127,10 @@
         "电视直播"
       ],
       "note": "央视/卫视/地方/港澳台/国际，带 EPG，仓库每天都有提交",
-      "stars": 29257,
+      "stars": 29265,
       "pushed_at": "2026-12-29",
       "last_commit": {
-        "sha": "e0490b3",
+        "sha": "eb5facd",
         "date": "2026-12-29",
         "message": "EPG Update."
       },
@@ -153,7 +153,7 @@
         "播放器"
       ],
       "note": "播放器本体，源靠上面的接口；播放器本身非常稳定",
-      "stars": 18922,
+      "stars": 18932,
       "pushed_at": "2026-11-12",
       "last_commit": {
         "sha": "4d3cbb3",
