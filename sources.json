@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 01:00:32 UTC",
+  "generated_at": "2027-01-02 00:58:54 UTC",
   "note": "本文件由 GitHub Actions 每日自动生成，请勿手工编辑。",
   "usage": {
     "怎么用": "小米电视装 TVBox / 影视仓 等空壳播放器，把 sources.json 里的 raw_base 拼上具体接口路径，填进播放器的『配置地址』即可。",
@@ -19,7 +19,7 @@
         "K歌"
       ],
       "note": "APK 资源汇总 + TVBox/影视仓接口配置源，最后提交几乎每天都有",
-      "stars": 32559,
+      "stars": 32674,
       "pushed_at": "2026-12-31",
       "last_commit": {
         "sha": "298a0a7",
@@ -48,12 +48,12 @@
         "直播源"
       ],
       "note": "单仓/多仓接口，含直播接口与配置线路",
-      "stars": 2463,
-      "pushed_at": "2026-12-29",
+      "stars": 2462,
+      "pushed_at": "2027-01-01",
       "last_commit": {
-        "sha": "00c06ae",
-        "date": "2026-12-29",
-        "message": "Update visitor counter in README"
+        "sha": "53b4bf6",
+        "date": "2027-01-01",
+        "message": "大家2027新年快乐！"
       },
       "homepage": "https://132130.top",
       "upstream": "https://github.com/Zhou-Li-Bin/Tvbox-QingNing",
@@ -64,7 +64,7 @@
       "playlist_extra_url": null,
       "playlist_extra_note": null,
       "guide_url": "https://github.com/Zhou-Li-Bin/Tvbox-QingNing#𝟬𝟱-单个接口分享链接",
-      "description": "永久免费更新/各类壳子软件推荐"
+      "description": "永久免费更新/各类壳子软件精选+推荐分享"
     },
     {
       "name": "iptv-api（直播源自动采集/校验/测速）",
@@ -74,7 +74,7 @@
         "电视直播"
       ],
       "note": "GitHub Actions 定时产出 M3U/TXT/API，自带测速校验",
-      "stars": 26826,
+      "stars": 26847,
       "pushed_at": "2026-10-14",
       "last_commit": {
         "sha": "6ea026f",
@@ -101,7 +101,7 @@
         "体育"
       ],
       "note": "央视/卫视/地方台 M3U，含体育与 F1 直播源",
-      "stars": 4835,
+      "stars": 4843,
       "pushed_at": "2026-12-11",
       "last_commit": {
         "sha": "6bb175c",
@@ -117,7 +117,7 @@
       "playlist_extra_url": null,
       "playlist_extra_note": null,
       "guide_url": "https://github.com/dongyubin/IPTV#2026最全最新iptv电视直播源及工具",
-      "description": "2026年12月更新直播源，体育直播源、F1直播源，IPTV电视直播源、APTV电视直播源、IPTV直播软件、中国IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6，TVBox接口，福利节目源，IPTV检查工具、电视家替代APP"
+      "description": "2027年1月更新直播源，体育直播源、F1直播源，IPTV电视直播源、APTV电视直播源、IPTV直播软件、中国IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6，TVBox接口，福利节目源，IPTV检查工具、电视家替代APP"
     },
     {
       "name": "fanmingming/live（每日更新 M3U 直播源）",
@@ -127,11 +127,11 @@
         "电视直播"
       ],
       "note": "央视/卫视/地方/港澳台/国际，带 EPG，仓库每天都有提交",
-      "stars": 29272,
-      "pushed_at": "2026-12-31",
+      "stars": 29282,
+      "pushed_at": "2027-01-01",
       "last_commit": {
-        "sha": "10979ab",
-        "date": "2026-12-31",
+        "sha": "e7b21db",
+        "date": "2027-01-01",
         "message": "EPG Update."
       },
       "homepage": "https://live.fanmingming.com/",
@@ -153,7 +153,7 @@
         "播放器"
       ],
       "note": "播放器本体，源靠上面的接口；播放器本身非常稳定",
-      "stars": 18964,
+      "stars": 18976,
       "pushed_at": "2026-11-12",
       "last_commit": {
         "sha": "4d3cbb3",
